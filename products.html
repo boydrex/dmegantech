@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f8f5ef">
+    <meta name="description" content="Small-batch objects, prints, and thoughtful things from D-Megan Studio.">
+    <title>Products — D-Megan Studio</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body data-page="products">
+    <div class="ambient ambient-one" aria-hidden="true"></div><div class="ambient ambient-two" aria-hidden="true"></div>
+    <div class="site-shell">
+        <header class="topbar">
+            <a class="brand" href="Index.html" aria-label="D-Megan Studio home"><span class="brand-mark">D<span>·</span>M</span><span class="brand-name">D-MEGAN <span>STUDIO</span></span></a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation"><span></span><span></span></button>
+            <nav id="main-nav" class="nav-links" aria-label="Main navigation">
+                <a class="nav-home" href="Index.html">Home</a>
+                <div class="nav-dropdown"><button class="dropdown-trigger" type="button" aria-expanded="false" aria-haspopup="true">Explore <span class="chevron" aria-hidden="true"></span></button>
+                    <div class="dropdown-panel"><a href="digital-arts.html"><span>01</span> Digital arts</a><a href="art-works.html"><span>02</span> Art works</a><a href="products.html"><span>03</span> Products</a><a href="about-us.html"><span>04</span> About the studio</a><a href="support.html"><span>05</span> Support</a></div>
+                </div>
+                <a class="nav-contact" href="support.html">Let’s talk <span aria-hidden="true">↗</span></a>
+            </nav>
+        </header>
+        <main>
+            <section class="page-hero">
+                <div class="reveal"><p class="eyebrow"><span class="status-dot"></span> Thoughtful things, made slowly</p><h1>Little things<br>for <span class="serif-accent">everyday life.</span></h1><p class="hero-intro">A small collection of considered objects and paper goods, made to bring a bit of warmth to ordinary days.</p><a class="button button-dark" href="#shop">Browse the collection <span aria-hidden="true">↓</span></a></div>
+                <div class="page-visual reveal" data-delay="120" aria-hidden="true"><span class="visual-sun"></span><span class="visual-orbit"></span><span class="visual-orbit orbit-b"></span><span class="visual-word">keep the good</span></div>
+            </section>
+            <section id="shop" class="content-section">
+                <div class="section-heading reveal"><div><p class="eyebrow">The studio shop</p><h2>Made with <span class="serif-accent">intention</span></h2></div><span class="project-index">SMALL BATCH · BIG HEART</span></div>
+                <div class="product-grid">
+                    <article class="product-card reveal"><div class="product-art"><span class="product-object"></span></div><div class="product-info"><div><h3>Sunday vessel</h3><p>Hand-finished ceramic</p></div><span class="product-price">Coming soon</span></div></article>
+                    <article class="product-card reveal" data-delay="100"><div class="product-art"><span class="product-object"></span></div><div class="product-info"><div><h3>Slow morning print</h3><p>Archival art print</p></div><span class="product-price">Coming soon</span></div></article>
+                    <article class="product-card reveal" data-delay="180"><div class="product-art"><span class="product-object"></span></div><div class="product-info"><div><h3>Quiet hours candle</h3><p>Warm, soft &amp; woodsy</p></div><span class="product-price">Coming soon</span></div></article>
+                </div>
+                <div class="contact-cta reveal"><p>Want to know when the shop opens?</p><a class="button button-light" href="support.html">Get in touch <span aria-hidden="true">↗</span></a></div>
+            </section>
+        </main>
+        <footer class="site-footer"><a class="brand footer-brand" href="Index.html"><span class="brand-mark">D<span>·</span>M</span><span class="brand-name">D-MEGAN <span>STUDIO</span></span></a><p>A small studio for ideas with feeling.</p><div class="footer-links"><a href="about-us.html">About</a><a href="support.html">Contact</a><span>© <span data-year></span> D-Megan Studio</span></div></footer>
+    </div>
+<script type="module">
+  // Import the functions you need from the SDKs you need
+  import { initializeApp } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-app.js";
+  import { getAnalytics } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-analytics.js";
+  // TODO: Add SDKs for Firebase products that you want to use
+  // https://firebase.google.com/docs/web/setup#available-libraries
+
+  // Your web app's Firebase configuration
+  // For Firebase JS SDK v7.20.0 and later, measurementId is optional
+  const firebaseConfig = {
+    apiKey: "AIzaSyC4s_8SusQk-aeTuWkTu1C2ZbrSJGk535c",
+    authDomain: "d-megan-tech.firebaseapp.com",
+    projectId: "d-megan-tech",
+    storageBucket: "d-megan-tech.firebasestorage.app",
+    messagingSenderId: "1071572014333",
+    appId: "1:1071572014333:web:f98f990d0f048da3925a94",
+    measurementId: "G-VNZEJS5PJQ"
+  };
+
+  // Initialize Firebase
+  const app = initializeApp(firebaseConfig);
+  const analytics = getAnalytics(app);
+</script>
+</body>
+</html>
